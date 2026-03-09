@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <GVL Name="GVL" Id="{92e33aba-6170-451c-b183-9d11aac1527d}">
+    <Declaration><![CDATA[{attribute 'qualified_only'}
+VAR_GLOBAL
+
+	bCall0 AT %Q* : BOOL;
+	bCall1 AT %Q* : BOOL;
+	bCall2 AT %Q* : BOOL;
+	bCall3 AT %Q* : BOOL;
+	
+	bOpenDoor AT %Q* : BOOL;
+	bCloseDoor AT %Q* : BOOL;
+	bSensorDoor AT %Q* : BOOL;
+	
+	bGoto0 AT %Q* : BOOL;
+	bGoto1 AT %Q* : BOOL;
+	bGoto2 AT %Q* : BOOL;
+	bGoto3 AT %Q* : BOOL;
+	
+	bSensorFloor0 AT %Q* : BOOL;
+	bSensorFloor1 AT %Q* : BOOL;
+	bSensorFloor2 AT %Q* : BOOL;
+	bSensorFloor3 AT %Q* : BOOL;
+	
+	bGoUp AT %I* : BOOL;
+	bGoDown AT %I* : BOOL;
+	bStop AT %I* : BOOL;
+	
+END_VAR]]></Declaration>
+  </GVL>
+</TcPlcObject>
